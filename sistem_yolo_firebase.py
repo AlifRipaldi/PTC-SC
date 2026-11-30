@@ -10,10 +10,10 @@ import requests
 from ultralytics import YOLO
 
 # Isi melalui environment variable lokal di laptop. Jangan taruh sandi di GitHub.
-API_KEY = os.getenv("FIREBASE_API_KEY", "")
-EMAIL = os.getenv("FIREBASE_EMAIL", "")
-PASSWORD = os.getenv("FIREBASE_PASSWORD", "")
-DATABASE_URL = os.getenv("FIREBASE_DATABASE_URL", "").rstrip("/")
+API_KEY = os.getenv("FIREBASE_API_KEY", "AIzaSyBpcTNsb90f3P5NBvA_FA1kcahl6nbayg8")
+EMAIL = os.getenv("FIREBASE_EMAIL", "device@sagatani.com")
+PASSWORD = os.getenv("FIREBASE_PASSWORD", "SagaTani49")
+DATABASE_URL = os.getenv("FIREBASE_DATABASE_URL", "https://sagatani-3091d-default-rtdb.asia-southeast1.firebasedatabase.app/").rstrip("/")
 DEVICE_ID = os.getenv("DEVICE_ID", "R-001")
 MODEL_PATH = os.getenv("YOLO_MODEL", "model/best.pt")
 CAMERA_INDEX = int(os.getenv("YOLO_CAMERA_INDEX", "0"))
