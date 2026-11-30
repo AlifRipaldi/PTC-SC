@@ -1,0 +1,9 @@
+# Local credentials and generated files
+.env
+.env.*
+!.env.example
+*firebase*secret*.json
+service-account*.json
+__pycache__/
+*.py[cod]
+log/

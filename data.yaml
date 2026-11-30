@@ -1,0 +1,6 @@
+path: D:/proyek_tikus/Merged
+train: train/images
+val: val/images
+test: test_sawah/images
+names:
+  0: tikus
