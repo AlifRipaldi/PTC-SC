@@ -2,8 +2,8 @@ import time
 import cv2
 from ultralytics import YOLO
 
-AMBANG = 0.85
-NOMOR_KAMERA = 0      # kalau layar hitam atau error, coba 1
+AMBANG = 0.25
+NOMOR_KAMERA = 1      # kalau layar hitam atau error, coba 1
 
 model = YOLO("model/best.pt")
 kamera = cv2.VideoCapture(NOMOR_KAMERA)
