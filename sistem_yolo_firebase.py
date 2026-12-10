@@ -16,8 +16,8 @@ PASSWORD = os.getenv("FIREBASE_PASSWORD", "SagaTani49")
 DATABASE_URL = os.getenv("FIREBASE_DATABASE_URL", "https://sagatani-3091d-default-rtdb.asia-southeast1.firebasedatabase.app/").rstrip("/")
 DEVICE_ID = os.getenv("DEVICE_ID", "R-001")
 MODEL_PATH = os.getenv("YOLO_MODEL", "model/best.pt")
-CAMERA_INDEX = int(os.getenv("YOLO_CAMERA_INDEX", "0"))
-CONFIDENCE = float(os.getenv("YOLO_CONFIDENCE", "0.60"))
+CAMERA_INDEX = int(os.getenv("YOLO_CAMERA_INDEX", "1"))
+CONFIDENCE = float(os.getenv("YOLO_CONFIDENCE", "0.25"))
 
 # Isi nama kelas jika model memiliki beberapa kelas, contoh: {"rat", "tikus"}.
 # None berarti semua kelas model dianggap tikus (cocok untuk model satu kelas).
